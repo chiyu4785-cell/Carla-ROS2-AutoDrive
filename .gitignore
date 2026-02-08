@@ -1,0 +1,7 @@
+build/
+install/
+log/
+__pycache__/
+.vscode/
+*.pyc
+.DS_Store

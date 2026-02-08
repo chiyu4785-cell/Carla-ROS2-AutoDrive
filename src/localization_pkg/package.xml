@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>localization_pkg</name>
+  <version>0.0.0</version>
+  <description>Carla vehicle localization and state publisher</description>
+  <maintainer email="chiyu4785@gmail.com">ubuntu22</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

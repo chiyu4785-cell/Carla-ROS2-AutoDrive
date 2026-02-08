@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>perception_pkg</name>
+  <version>0.0.0</version>
+  <description>YOLOv11 perception module for Carla</description>
+  <maintainer email="chiyu4785@gmail.com">ubuntu22</maintainer>
+  <license>Apache-2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
